@@ -1,0 +1,503 @@
+{
+  "title": "Welcome to Responsible Business",
+  "displayTitle": "Welcome to Responsible Business",
+  "body": "<p>&nbsp;Nunc fringilla, nibh et iaculis commodo, metus nunc sollicitudin tortor, eu malesuada enim leo in nisi. In varius erat odio, id sagittis nunc luctus quis.&nbsp;</p><p>Aliquam aliquet, nunc ut molestie fringilla, enim diam interdum nisl, non dictum augue justo nec nisi. Suspendisse faucibus, lorem nec egestas vestibulum, tellus leo fringilla leo, id feugiat felis mauris ac arcu. Suspendisse nec nibh non dui finibus dictum sit amet in ligula. Proin non tincidunt nisi, non porta nibh.&nbsp;</p><p>Duis iaculis ultrices nisi ac posuere. Curabitur eu auctor ligula, a semper leo. Phasellus in tortor vel sapien pharetra mollis at sed nisl. Nunc convallis risus et eros congue rhoncus.</p>",
+  "subtitle": "",
+  "description": "",
+  "instruction": "",
+  "_htmlClasses": "",
+  "_isA11yCompletionDescriptionEnabled": true,
+  "_latestTrackingId": 19,
+  "_buttons": {
+    "_submit": {
+      "buttonText": "Submit",
+      "ariaLabel": "Submit"
+    },
+    "_reset": {
+      "buttonText": "Reset",
+      "ariaLabel": "Reset"
+    },
+    "_showCorrectAnswer": {
+      "buttonText": "Show correct answer",
+      "ariaLabel": "Show correct answer"
+    },
+    "_hideCorrectAnswer": {
+      "buttonText": "Show your answer",
+      "ariaLabel": "Show your answer"
+    },
+    "_showFeedback": {
+      "buttonText": "Show feedback",
+      "ariaLabel": "Show feedback"
+    },
+    "remainingAttemptsText": "attempts remaining",
+    "remainingAttemptText": "final attempt",
+    "disabledAriaLabel": "This button is disabled at the moment"
+  },
+  "_classes": "",
+  "_requireCompletionOf": -1,
+  "_lockType": "",
+  "_id": "course",
+  "_start": {
+    "_isEnabled": true,
+    "_startIds": [
+      {
+        "_id": "68b73eee4001500ca03c78e8",
+        "_skipIfComplete": false,
+        "_className": ""
+      }
+    ],
+    "_force": false,
+    "_isMenuDisabled": false
+  },
+  "_globals": {
+    "_accessibility": {
+      "skipNavigationText": "Skip navigation",
+      "_ariaLabels": {
+        "answeredIncorrectly": "You answered incorrectly",
+        "answeredCorrectly": "You answered correctly",
+        "selectedAnswer": "selected",
+        "unselectedAnswer": "not selected",
+        "skipNavigation": "Skip Navigation",
+        "previous": "Back",
+        "navigationDrawer": "Resources",
+        "close": "Close",
+        "closeDrawer": "Close Drawer",
+        "closeResources": "Close resources",
+        "drawer": "Top of side drawer",
+        "closePopup": "Close popup",
+        "next": "Next",
+        "done": "Done",
+        "complete": "Completed",
+        "incomplete": "Incomplete",
+        "incorrect": "Incorrect",
+        "correct": "Correct",
+        "locked": "Locked",
+        "visited": "Visited",
+        "required": "Required",
+        "optional": "Optional"
+      },
+      "altFeedbackTitle": "Feedback"
+    },
+    "_extensions": {
+      "_tutor": {
+        "hideFeedback": "Hide feedback"
+      },
+      "_pageLevelProgress": {
+        "pageLevelProgress": "Page sections",
+        "pageLevelProgressIndicatorBar": "Page progress. Use this to listen to the list of regions in this topic and whether they're completed. You can jump directly to any that are incomplete or which sound particularly interesting. {{percentageComplete}}%",
+        "pageLevelProgressMenuBar": "Page completion {{percentageComplete}}%",
+        "optionalContent": "Optional content",
+        "_navOrder": "70",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Page progress"
+        },
+        "_showLabel": true,
+        "navLabel": "Page progress",
+        "_drawerPosition": "auto"
+      },
+      "_bookmarking": {
+        "resumeButtonText": "Resume",
+        "resumeButtonAriaLabel": "Navigate to your furthest point of progress."
+      },
+      "_homeButton": {
+        "_navOrder": "-1",
+        "_showLabel": true,
+        "navLabel": "Menu",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Menu"
+        }
+      },
+      "_drawer": {
+        "_navOrder": 100,
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "{{ariaLabel}}"
+        }
+      },
+      "_navigation": {
+        "_skipButton": {
+          "_navOrder": -100
+        },
+        "_backButton": {
+          "_navOrder": 0
+        },
+        "_backNavTooltip": {
+          "_isEnabled": true,
+          "text": "{{ariaLabel}}"
+        },
+        "_spacers": [
+          {
+            "_navOrder": 50
+          }
+        ]
+      }
+    },
+    "_components": {
+      "_accordionResults": {
+        "passed": "passed",
+        "failed": "not passed"
+      },
+      "_confidenceSlider": {
+        "ariaRegion": "Answer the question by selecting a value from the range. Once you have done so, select the submit button below.",
+        "ariaUserAnswer": "Earlier in the course, you provided {{{linkedValue}}} as an answer to this question.",
+        "labelStart": "1",
+        "labelEnd": "1"
+      },
+      "_text": {
+        "ariaRegion": ""
+      },
+      "_narrative": {
+        "ariaRegion": "Slide show. Select the next button to progress.",
+        "previous": "{{#if title}}Back to {{{title}}} (item {{itemNumber}} of {{totalItems}}){{else}}{{_globals._accessibility._ariaLabels.previous}}{{/if}}",
+        "next": "{{#if title}}Forward to {{{title}}} (item {{itemNumber}} of {{totalItems}}){{else}}{{_globals._accessibility._ariaLabels.next}}{{/if}}",
+        "titleDialog": "Item {{itemNumber}} of {{totalItems}}",
+        "titleStrapline": "Find out more"
+      },
+      "_media": {
+        "ariaRegion": "Media player{{#any _transcript._inlineTranscript _transcript._externalTranscript}} and transcript{{/any}}.",
+        "skipToTranscript": "Skip to transcript",
+        "playText": "Play",
+        "pauseText": "Pause",
+        "stopText": "Stop",
+        "audioPlayerText": "Audio Player",
+        "videoPlayerText": "Video Player",
+        "tracksText": "Captions/Subtitles",
+        "timeSliderText": "Time Slider",
+        "muteText": "Mute Toggle",
+        "unmuteStatusText": "Unmute",
+        "muteStatusText": "Mute",
+        "volumeSliderText": "Volume Slider",
+        "fullscreenText": "Fullscreen",
+        "goFullscreenText": "Go Fullscreen",
+        "turnOffFullscreenText": "Turn off Fullscreen",
+        "noneText": "None",
+        "skipBackText": "Skip back %1 seconds",
+        "allyVolumeControlText": "Use Up/Down Arrow keys to increase or decrease volume.",
+        "progessHelpText": "Use Left/Right Arrow keys to advance one second, Up/Down arrows to advance ten seconds."
+      },
+      "_accordion": {
+        "ariaRegion": "List of expandable sections. Select each button to expand the content."
+      },
+      "_graphic": {
+        "ariaRegion": "",
+        "scrollAriaLabel": "Use the scrollbar to pan the image left and right. {{#if _graphic.alt}}{{_graphic.alt}}{{/if}}"
+      },
+      "_assessmentResults": {
+        "ariaRegion": "Assessment results.",
+        "retryText": "Retry"
+      },
+      "_hotgrid": {
+        "ariaRegion": "Selectable image component. Select each item to show more information.",
+        "item": "Item",
+        "previous": "{{#if title}}Back to {{{title}}} (item {{itemNumber}} of {{totalItems}}){{else}}{{_globals._accessibility._ariaLabels.previous}}{{/if}}",
+        "next": "{{#if title}}Forward to {{{title}}} (item {{itemNumber}} of {{totalItems}}){{else}}{{_globals._accessibility._ariaLabels.next}}{{/if}}",
+        "popupPagination": "{{itemNumber}} / {{totalItems}}"
+      },
+      "_vimeo": {
+        "ariaRegion": "This is a media component which displays a Vimeo video. Select the play / pause button to watch it.",
+        "skipToTranscript": "Skip to transcript"
+      },
+      "_youtube": {
+        "ariaRegion": "This is a media component which displays a YouTube video. Select the play / pause button to watch it.",
+        "skipToTranscript": "Skip to transcript"
+      },
+      "_roleSelector": {
+        "ariaRegion": "Choose your role",
+        "role": "Role",
+        "changeRoleTitle": "Change your role?",
+        "changeRoleBody": "Are you sure you want to change your role?",
+        "labelChangeRoleOk": "Yes",
+        "labelChangeRoleCancel": "No"
+      },
+      "_hotgraphic": {
+        "ariaRegion": "Image with selectable areas. Select each button to show more information.",
+        "item": "Item {{{itemNumber}}} of {{{totalItems}}}",
+        "previous": "{{#if title}}Back to {{{title}}} (item {{itemNumber}} of {{totalItems}}){{else}}{{_globals._accessibility._ariaLabels.previous}}{{/if}}",
+        "next": "{{#if title}}Forward to {{{title}}} (item {{itemNumber}} of {{totalItems}}){{else}}{{_globals._accessibility._ariaLabels.next}}{{/if}}",
+        "popupPagination": "{{itemNumber}} / {{totalItems}}"
+      },
+      "_matching": {
+        "ariaRegion": "Matching. Select from lists and then submit.",
+        "ariaCorrectAnswer": "The correct answer for {{{itemText}}} is {{{correctAnswer}}}",
+        "ariaUserAnswer": "The answer you chose for {{{itemText}}} was {{{userAnswer}}}",
+        "correctAnswerPrefix": "The correct answer is",
+        "correctAnswersPrefix": "The correct answers are"
+      },
+      "_textinput": {
+        "ariaRegion": "Text input. Type your answer and then submit.",
+        "correctAnswerPrefix": "The correct answer is",
+        "correctAnswersPrefix": "Accepted correct answers include"
+      },
+      "_mcq": {
+        "ariaRegion": "Multiple choice question",
+        "ariaCorrectAnswer": "The correct answer is {{{correctAnswer}}}",
+        "ariaCorrectAnswers": "The correct answers are {{{correctAnswer}}}",
+        "ariaUserAnswer": "The answer you chose was {{{userAnswer}}}",
+        "ariaUserAnswers": "The answers you chose were {{{userAnswer}}}"
+      },
+      "_gmcq": {
+        "ariaRegion": "Multiple choice question",
+        "ariaCorrectAnswer": "The correct answer is {{{correctAnswer}}}",
+        "ariaCorrectAnswers": "The correct answers are {{{correctAnswer}}}",
+        "ariaUserAnswer": "The answer you chose was {{{userAnswer}}}",
+        "ariaUserAnswers": "The answers you chose were {{{userAnswer}}}"
+      },
+      "_slider": {
+        "ariaRegion": "Slider. Respond to the question by selecting a value on the scale and then submit.",
+        "ariaCorrectAnswer": "The correct answer is {{{correctAnswer}}}",
+        "ariaCorrectAnswerRange": "The correct answer is any value from {{{bottom}}} to {{{top}}}",
+        "ariaUserAnswer": "The answer you chose was {{{userAnswer}}}",
+        "labelStart": "Start of the scale",
+        "labelEnd": "End of the scale"
+      },
+      "_pageNav": {
+        "ariaRegion": "Course navigation."
+      },
+      "_quickQuestions": {
+        "ariaRegion": "Quick Questions. Choose an answer from each row and select Submit.",
+        "ariaCorrectAnswer": "The correct answer for {{{itemText}}} is {{{correctAnswer}}}",
+        "ariaUserAnswer": "The answer you chose for {{{itemText}}} was {{{userAnswer}}}"
+      },
+      "_hero": {
+        "ariaRegion": "Hero ARIA region"
+      },
+      "_list": {
+        "ariaRegion": ""
+      }
+    },
+    "_menu": {
+      "_boxMenu": {
+        "itemCount": "Item {{_nthChild}} of {{_totalChild}}",
+        "durationLabel": ""
+      }
+    }
+  },
+  "_type": "course",
+  "themeVariables": {
+    "_global": {
+      "font-color": "#f7f7f7",
+      "font-color-inverted": "#303030",
+      "link": "#ffd100",
+      "link-inverted": "#303030",
+      "link-hover": "#ffa300",
+      "link-inverted-hover": "#1b1d24",
+      "heading-color": "#00b140",
+      "heading-color-inverted": "#303030"
+    },
+    "_items": {
+      "item-color": "#00b140",
+      "item-color-inverted": "#1b1d24",
+      "item-color-hover": "#065f28",
+      "item-color-inverted-hover": "#f7f7f7",
+      "item-color-selected": "#1b1d24",
+      "item-color-inverted-selected": "#f7f7f7",
+      "visited": "#1b1d24",
+      "visited-inverted": "#b1b1b1"
+    },
+    "_buttons": {
+      "btn-color": "#1b1d24",
+      "btn-color-inverted": "#ffd100",
+      "btn-color-hover": "#1b1d24",
+      "btn-color-inverted-hover": "#ffa300",
+      "btn-icon-color": "#1b1d24",
+      "btn-icon-color-inverted": "#ffd100",
+      "btn-icon-color-hover": "#1b1d24",
+      "btn-icon-color-inverted-hover": "#ffa300",
+      "disabled": "#1b1d24",
+      "disabled-inverted": "#b1b1b1"
+    },
+    "_validation": {
+      "validation-success": "#00b140",
+      "validation-success-inverted": "#1b1d24",
+      "validation-error": "#e1251b",
+      "validation-error-inverted": "#1b1d24"
+    },
+    "_progress": {
+      "progress": "#00b140",
+      "progress-inverted": "#1b1d24",
+      "progress-border": "#f7f7f7"
+    },
+    "_menu": {
+      "menu-item": "#303030",
+      "menu-item-inverted": "#f7f7f7",
+      "menu-item-border-color": "#1b1d24",
+      "menu-item-progress": "#f7f7f7",
+      "menu-item-progress-inverted": "#303030",
+      "menu-item-progress-border": "#f7f7f7",
+      "menu-item-btn-color": "#1b1d24",
+      "menu-item-btn-color-inverted": "#ffd100",
+      "menu-item-btn-color-hover": "#1b1d24",
+      "menu-item-btn-color-inverted-hover": "#ffa300"
+    },
+    "_nav": {
+      "nav": "#303030",
+      "nav-inverted": "#f7f7f7",
+      "nav-icon": "#1b1d24",
+      "nav-icon-inverted": "#f7f7f7",
+      "nav-icon-hover": "#1b1d24",
+      "nav-icon-inverted-hover": "#ffffff",
+      "nav-progress": "#00b140",
+      "nav-progress-inverted": "#1b1d24",
+      "nav-progress-border": "#f7f7f7",
+      "nav-progress-hover": "#ffffff",
+      "nav-progress-inverted-hover": "#1b1d24",
+      "nav-progress-border-hover": "#ffffff"
+    },
+    "_notify": {
+      "notify": "#1b1d24",
+      "notify-inverted": "#f7f7f7",
+      "notify-link": "#ffd100",
+      "notify-link-hover": "#ffa300",
+      "notify-btn": "#303030",
+      "notify-btn-inverted": "#ffd100",
+      "notify-btn-hover": "#303030",
+      "notify-btn-inverted-hover": "#ffa300",
+      "notify-icon": "#00b140",
+      "notify-icon-inverted": "#1b1d24",
+      "notify-icon-hover": "#065f28",
+      "notify-icon-inverted-hover": "#ffffff"
+    },
+    "_drawer": {
+      "drawer": "#303030",
+      "drawer-inverted": "#f7f7f7",
+      "drawer-link": "#ffd100",
+      "drawer-link-hover": "#ffa300",
+      "drawer-icon": "#1b1d24",
+      "drawer-icon-inverted": "#ffd100",
+      "drawer-icon-hover": "#1b1d24",
+      "drawer-icon-inverted-hover": "#ffa300",
+      "drawer-item": "#1b1d24",
+      "drawer-item-inverted": "#ffd100",
+      "drawer-item-hover": "#1b1d24",
+      "drawer-item-inverted-hover": "#ffa300",
+      "drawer-item-selected": "#1b1d24",
+      "drawer-item-inverted-selected": "#ffd100",
+      "drawer-progress": "#00b140",
+      "drawer-progress-inverted": "#1b1d24",
+      "drawer-progress-border": "#f7f7f7",
+      "drawer-progress-hover": "#065f28",
+      "drawer-progress-inverted-hover": "#1b1d24",
+      "drawer-progress-border-hover": "#ffffff"
+    },
+    "_misc": {
+      "background": "#303030",
+      "background-inverted": "#ffffff",
+      "shadow": "#303030",
+      "shadow-inverted": "#ffffff"
+    }
+  },
+  "_navigation": {
+    "_isDefaultNavigationDisabled": false,
+    "_navigationAlignment": "top",
+    "_isBottomOnTouchDevices": false,
+    "_showLabel": true,
+    "_showLabelAtWidth": "medium",
+    "_labelPosition": "auto"
+  },
+  "_tooltips": {
+    "_isEnabled": false
+  },
+  "_keepScrollPosition": {
+    "_isEnabled": true
+  },
+  "_tutor": {
+    "_type": "notify",
+    "_classes": "",
+    "_hasNotifyBottomButton": false,
+    "_button": {
+      "text": "{{_globals._extensions._tutor.hideFeedback}}",
+      "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+    }
+  },
+  "_pageLevelProgress": {
+    "_isEnabled": true,
+    "title": "",
+    "_showPageCompletion": true,
+    "_isCompletionIndicatorEnabled": false,
+    "_isShownInNavigationBar": true,
+    "_showAtCourseLevel": false,
+    "_useCourseProgressInNavigationButton": false
+  },
+  "_bookmarking": {
+    "_isEnabled": true,
+    "_level": "component",
+    "_location": "previous",
+    "_showPrompt": true,
+    "_autoRestore": true,
+    "title": "Proceed",
+    "body": "Would you like to continue where you left off?",
+    "_buttons": {
+      "yes": "Continue",
+      "no": "Go to menu"
+    }
+  },
+  "_homeButton": {
+    "_isEnabled": true,
+    "_hideHomeButton": false,
+    "_redirectToId": "68b73eee4001500ca03c78e8",
+    "alt": "Introduction",
+    "navLabel": "Introduction",
+    "_navTooltip": {
+      "_isEnabled": true,
+      "text": "Introduction"
+    }
+  },
+  "_pageIncompletePrompt": {
+    "_isEnabled": true,
+    "title": "The page is incomplete",
+    "message": "Are you sure you would like to leave? Check the progress indicator and see what you need to complete.",
+    "_classes": "",
+    "_buttons": {
+      "yes": "Leave",
+      "no": "Stay"
+    }
+  },
+  "_boxMenu": {
+    "_graphic": {
+      "_src": "",
+      "alt": ""
+    },
+    "_backgroundImage": {
+      "_xlarge": "",
+      "_large": "",
+      "_medium": "",
+      "_small": ""
+    },
+    "_backgroundStyles": {
+      "_backgroundRepeat": "no-repeat",
+      "_backgroundSize": "auto",
+      "_backgroundPosition": "center center"
+    },
+    "_menuHeader": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      },
+      "_backgroundImage": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_backgroundStyles": {
+        "_backgroundRepeat": "no-repeat",
+        "_backgroundSize": "cover",
+        "_backgroundPosition": "center center"
+      },
+      "_minimumHeights": {
+        "_xlarge": null,
+        "_large": null,
+        "_medium": null,
+        "_small": null
+      }
+    }
+  },
+  "_vanilla": {
+    "_favIcon": {
+      "_src": ""
+    }
+  }
+}

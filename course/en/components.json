@@ -1,0 +1,1883 @@
+[
+  {
+    "_component": "pageNav",
+    "_classes": "pagenav_flexend",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68b73eee4001500ca03c7905",
+    "_parentId": "68b73eee4001500ca03c78f4",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_loopStyle": "allPages",
+    "_shouldSkipOptionalPages": false,
+    "_buttons": {
+      "_previous": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "inline-icon icon icon-controls-left",
+        "_iconAlignment": "auto",
+        "text": "Go to the introduction",
+        "ariaLabel": "Previous Page",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        },
+        "_customRouteId": ""
+      },
+      "_root": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_iconAlignment": "auto",
+        "text": "Go to Menu",
+        "ariaLabel": "Go to menu",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        },
+        "_customRouteId": ""
+      },
+      "_up": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_iconAlignment": "auto",
+        "text": "Back to menu",
+        "ariaLabel": "Back to menu",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        },
+        "_customRouteId": ""
+      },
+      "_returnToPreviousLocation": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_iconAlignment": "auto",
+        "text": "Return",
+        "ariaLabel": "Return to previous location",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Return to previous location"
+        }
+      },
+      "_next": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "inline-icon icon icon-controls-right",
+        "_iconAlignment": "right",
+        "text": "Go to adopt a progressive mindset ",
+        "ariaLabel": "Go to adopt a progressive mindset ",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        },
+        "_customRouteId": ""
+      },
+      "_close": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_iconAlignment": "auto",
+        "text": "Close",
+        "ariaLabel": "Close window",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        }
+      }
+    }
+  },
+  {
+    "_component": "pageNav",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68b73eee4001500ca03c7906",
+    "_parentId": "68b73eee4001500ca03c78f5",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": true
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_loopStyle": "none",
+    "_shouldSkipOptionalPages": false,
+    "_buttons": {
+      "_returnToPreviousLocation": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Return",
+        "ariaLabel": "Return to previous location",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}"
+      },
+      "_previous": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Previous",
+        "ariaLabel": "Previous Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_root": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Go to Menu",
+        "ariaLabel": "Go to menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_up": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Back to menu",
+        "ariaLabel": "Back to menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_next": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": true,
+        "text": "Next",
+        "ariaLabel": "Next Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_sibling": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "{{inc index}}",
+        "ariaLabel": "Page {{inc index}}",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_close": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Close",
+        "ariaLabel": "Close window",
+        "_showTooltip": false,
+        "tooltip": "Close window"
+      }
+    }
+  },
+  {
+    "_component": "text",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "What the company Responsible Business strategy is",
+    "displayTitle": "What the company Responsible Business strategy is",
+    "body": "<p>Ut ac massa pellentesque, porttitor neque id, congue arcu. Donec tincidunt est hendrerit nulla iaculis, malesuada lacinia dolor fringilla.<br>Donec lobortis nulla sed molestie feugiat. Morbi vitae massa quis augue consequat egestas id sed quam. Phasellus consequat velit vel sapien venenatis, vel tempor augue eleifend.</p>",
+    "_id": "68b73eee4001500ca03c7907",
+    "_parentId": "68b73eee4001500ca03c78f8",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": ""
+  },
+  {
+    "_component": "pageNav",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68b73eee4001500ca03c7908",
+    "_parentId": "68b73eee4001500ca03c78f9",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_loopStyle": "none",
+    "_shouldSkipOptionalPages": false,
+    "_buttons": {
+      "_returnToPreviousLocation": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Return",
+        "ariaLabel": "Return to previous location",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}"
+      },
+      "_previous": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "inline-icon icon icon-controls-left",
+        "_alignIconRight": false,
+        "text": "Go to adopt a progressive mindset",
+        "ariaLabel": "Previous Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_root": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Menu",
+        "ariaLabel": "Go to main menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_up": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Back to menu",
+        "ariaLabel": "Back to menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_next": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": true,
+        "text": "Next",
+        "ariaLabel": "Next Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_sibling": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "{{inc index}}",
+        "ariaLabel": "Page {{inc index}}",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_close": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "inline-icon icon icon-cross",
+        "_alignIconRight": true,
+        "text": "Close window",
+        "ariaLabel": "Close window",
+        "_showTooltip": false,
+        "tooltip": "Close window"
+      }
+    }
+  },
+  {
+    "_component": "list",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "About this learning design",
+    "displayTitle": "About this learning design",
+    "body": "",
+    "_id": "68b73eee4001500ca03c7909",
+    "_parentId": "68b73eee4001500ca03c78fa",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_columns": 0,
+    "_orderedList": false,
+    "_animateList": false,
+    "_percentInviewVertical": 70,
+    "_itemHorizontalAlignment": "start",
+    "_bulletAlignment": "start",
+    "_items": [
+      {
+        "title": "Visual accessibility settings",
+        "body": "You can visit the visual accessibility settings in the navigation bar to adjust the display to your preferred options for readability and learning.",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "How this course works",
+        "body": "To complete this course you will need to interact with all the activities. You can track your progress using the indicator in the navigation bar.",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Why does it have a dark background?",
+        "body": "This learning has been created to be more energy efficient in that;<ul><li>The dark background takes less energy to illuminate. Green is also a low energy colour. Did you know that white is the most energy-intensive and blue pixels use around 25% more energy than red or green?</li><li>There have been no videos used because videos almost always constitute the largest use of energy on a website.​</li></ul>We have selectively used images where they were felt to especially enhance learning. Images (even small ones) all take up energy, so we should try and be mindful of the size and number of images included in our work.",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      }
+    ],
+    "bodyAfter": ""
+  },
+  {
+    "_component": "graphic",
+    "_classes": "col-md-2",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68b73eee4001500ca03c790a",
+    "_parentId": "68b73eee4001500ca03c78ef",
+    "_type": "component",
+    "_layout": "left",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_graphic": {
+      "alt": "",
+      "longdescription": "",
+      "large": "course/en/assets/b53c48db1669cb0285286aeb61de7b29e46d5b3c.png",
+      "small": "course/en/assets/b53c48db1669cb0285286aeb61de7b29e46d5b3c.png",
+      "attribution": "",
+      "_url": "",
+      "_target": null
+    },
+    "_isScrollable": false,
+    "_defaultScrollPercent": 0
+  },
+  {
+    "_component": "text",
+    "_classes": "col-md-10",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Quote",
+    "displayTitle": "",
+    "body": "<blockquote><p><i>Morbi venenatis id est at imperdiet. Duis mollis quam quis magna ornare hendrerit sit amet ut enim. Vivamus non fermentum ex. Aliquam ut mi at augue pretium volutpat at ut augue. Fusce vel nibh et ligula interdum faucibus in sed lacus. Ut non egestas sem. Fusce consectetur imperdiet dapibus.</i></p></blockquote>",
+    "_id": "68b73eee4001500ca03c790b",
+    "_parentId": "68b73eee4001500ca03c78ef",
+    "_type": "component",
+    "_layout": "right",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Firstname Surname, Job title Year"
+  },
+  {
+    "_component": "confidenceSlider",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Confidence slider",
+    "displayTitle": "Confidence slider",
+    "body": "<p>How confident does the learner feel talking about the company's stance as a responsible business?&nbsp;</p>",
+    "_id": "68b73eee4001500ca03c790c",
+    "_parentId": "68b73eee4001500ca03c78f0",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Drag the slider to make your choice and select Submit with 1 being the least confident and 5 being the most confident.  ",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "confidence",
+    "labelStart": "Not at all confident",
+    "labelEnd": "Extremely confident",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_correctAnswer": "",
+    "_correctRange": {
+      "_bottom": 0,
+      "_top": 0
+    },
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "<p>We will revisit this question at the end of the learning to see if you still feel the same.</p>",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": []
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_component": "list",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "A list of information",
+    "displayTitle": "A list of information",
+    "body": "<p>Introductory text about why the company wants to train the employees about the social environmental impact and to signpost where to go when learners want to learn more or join community groups.</p>",
+    "_id": "68b73eee4001500ca03c790d",
+    "_parentId": "68b73eee4001500ca03c78f1",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_columns": 0,
+    "_orderedList": true,
+    "_animateList": false,
+    "_percentInviewVertical": 70,
+    "_itemHorizontalAlignment": "start",
+    "_bulletAlignment": "start",
+    "_items": [
+      {
+        "title": "",
+        "body": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet turpis eget dui malesuada convallis.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "",
+        "body": "<p>Nunc libero ex, dignissim eget elit et, fringilla cursus velit. Aenean ut arcu at lectus efficitur rhoncus quis et magna. Phasellus fermentum ipsum vitae sapien porttitor viverra. Ut a tempus tortor. Pellentesque eget pretium nulla, in egestas felis. &nbsp;&nbsp;</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "",
+        "body": "<p>Quisque fermentum lacus neque, eu porttitor diam vestibulum non. Phasellus et urna egestas, tincidunt arcu et, mattis magna. Vestibulum quis est vel nulla vehicula pellentesque.&nbsp;</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "",
+        "body": "<p>Donec dignissim dui ligula, vel molestie nisi fringilla eu. Nam dignissim eros tortor, at semper ligula scelerisque non.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      }
+    ],
+    "bodyAfter": ""
+  },
+  {
+    "_component": "text",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Page Summary",
+    "displayTitle": "Page Summary",
+    "body": "<ul><li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li><li>Nunc mattis ante eget nulla fringilla dignissim.</li><li>Integer nec risus varius, viverra ligula vel, faucibus velit.</li><li>Quisque pulvinar erat sit amet nunc tincidunt, non volutpat augue molestie.</li></ul>",
+    "_id": "68b73eee4001500ca03c790e",
+    "_parentId": "68b73eee4001500ca03c78f3",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": ""
+  },
+  {
+    "_component": "mcq",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Question one",
+    "displayTitle": "Question one",
+    "body": "<p>A scenario about a employee sending a presentation to test the learners ability to choose the ‘greener’ choice.</p>",
+    "_id": "68b73eee4001500ca03c790f",
+    "_parentId": "68b73eee4001500ca03c78fb",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Option one (correct)",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option two (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option three (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option four (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 1,
+    "_feedback": {
+      "title": "",
+      "correct": "<p>Correct!<br><br>Confirm why the learner is correct, with facts and further information about why the answer is correct.&nbsp;</p>",
+      "_incorrect": {
+        "final": "<p>Not quite.<br><br>Confirm why the learner is incorrect, with facts and further information about why the correct answer is correct.&nbsp;</p>",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_component": "pageNav",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68b73eee4001500ca03c7910",
+    "_parentId": "68b73eee4001500ca03c78fc",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_loopStyle": "none",
+    "_shouldSkipOptionalPages": true,
+    "_buttons": {
+      "_previous": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "inline-icon icon icon-controls-left",
+        "_iconAlignment": "auto",
+        "text": "Go to adopt a progressive mindset",
+        "ariaLabel": "Go to adopt a progressive mindset",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        },
+        "_customRouteId": ""
+      },
+      "_root": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_iconAlignment": "auto",
+        "text": "Go to Menu",
+        "ariaLabel": "Go to main menu",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        },
+        "_customRouteId": ""
+      },
+      "_up": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_iconAlignment": "auto",
+        "text": "Back to menu",
+        "ariaLabel": "Back to menu",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        },
+        "_customRouteId": ""
+      },
+      "_returnToPreviousLocation": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_iconAlignment": "auto",
+        "text": "Return",
+        "ariaLabel": "Return to previous location",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Return to previous location"
+        }
+      },
+      "_next": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "inline-icon icon icon-controls-right",
+        "_iconAlignment": "right",
+        "text": "Go to next steps",
+        "ariaLabel": "Go to next steps",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        },
+        "_customRouteId": ""
+      },
+      "_close": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_iconAlignment": "auto",
+        "text": "Close",
+        "ariaLabel": "Close window",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Home"
+        }
+      }
+    }
+  },
+  {
+    "_component": "text",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Adopt the mindset!",
+    "displayTitle": "Adopt the mindset!",
+    "body": "<p>Text about why it is important to think about the planet and people and why little changes can also make a big impact.</p>",
+    "_id": "68b73eee4001500ca03c7916",
+    "_parentId": "68b73eee4001500ca03c78fd",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": ""
+  },
+  {
+    "_component": "text",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Meet the team",
+    "displayTitle": "Meet the team",
+    "body": "<p>A paragraph about the team dedicated to ensuring the company's Responsible Business strategy.</p>",
+    "_id": "68b73eee4001500ca03c7917",
+    "_parentId": "68b73eee4001500ca03c78f6",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": ""
+  },
+  {
+    "_component": "accordion",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Courses available ",
+    "displayTitle": "Courses available ",
+    "body": "<p>Each drop down included links to more information, guidance and module for the related topics.</p>",
+    "_id": "68b73eee4001500ca03c7918",
+    "_parentId": "68b73eee4001500ca03c78f7",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Select the buttons below to see more information about each course. ",
+    "_setCompletionOn": "allItems",
+    "_items": [
+      {
+        "title": "People",
+        "body": "<ul><li>Nulla facilisis dui non risus convallis, at feugiat diam egestas.</li><li>Maecenas blandit urna vehicula mollis dictum.</li><li>Praesent eu orci eget erat consectetur consectetur.</li></ul>",
+        "_titleIcon": "",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      },
+      {
+        "title": "Planet",
+        "body": "<ul><li>Aenean posuere dui sed dolor accumsan posuere.</li><li>Nunc ut est bibendum, viverra lectus a, pulvinar leo.</li><li>Vestibulum at ante maximus, sagittis nisi ac, rhoncus orci.</li></ul>",
+        "_titleIcon": "",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      },
+      {
+        "title": "Product",
+        "body": "<ul><li>Morbi molestie metus nec lobortis lobortis.</li><li>Fusce vel arcu tempus, iaculis risus et, accumsan tortor.</li><li>Nulla sagittis leo id viverra egestas.</li><li>Duis eu tortor sit amet lacus volutpat cursus eget nec orci.</li></ul>",
+        "_titleIcon": "",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      }
+    ],
+    "_shouldCollapseItems": true,
+    "_shouldExpandFirstItem": false,
+    "_isCenterAligned": false
+  },
+  {
+    "_component": "confidenceSlider",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Recap confidence slider",
+    "displayTitle": "Recap confidence slider",
+    "body": "<p>We asked at the beginning of the learning how confident does the learner feel talking about the company's stance as a responsible business? Let’s revisit this before closing the course for today.&nbsp;</p>",
+    "_id": "68b73eee4001500ca03c7919",
+    "_parentId": "68b73eee4001500ca03c7903",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Drag the slider to make your choice and select Submit with 1 being the least confident and 5 being the most confident.  ",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "6537dfac4e1e796d89d44ff8",
+    "ariaScaleName": "confidence",
+    "labelStart": "Not at all confident",
+    "labelEnd": "Extremely confident",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_correctAnswer": "",
+    "_correctRange": {
+      "_bottom": 3,
+      "_top": 3
+    },
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "<p>Hopefully your confidence has risen during this learning, if not, please use all the training that is available to continue your understanding. Only together can we become a responsible business.</p>",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": []
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_component": "list",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Planet, People, and Product",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68b73eee4001500ca03c791a",
+    "_parentId": "68b73eee4001500ca03c78f2",
+    "_type": "component",
+    "_layout": "right",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_columns": 2,
+    "_orderedList": false,
+    "_animateList": false,
+    "_percentInviewVertical": 70,
+    "_itemHorizontalAlignment": "start",
+    "_bulletAlignment": "start",
+    "_items": [
+      {
+        "title": "Diversity, Equity and Inclusion",
+        "body": "<p>Ut non egestas semusce consectetur imperdiet dapibus.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/a632ccb52f688e1d3959e99b1bc73f7de47d37e1.png",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Empowering our people",
+        "body": "<p>Nunc fringilla, nibh et iaculis commodo, metus nunc sollicitudin tortor, eu malesuada enim leo in nisi.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/a632ccb52f688e1d3959e99b1bc73f7de47d37e1.png",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Climate action",
+        "body": "<p>In varius erat odio, id sagittis nunc luctus quis. Aliquam aliquet.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/1a5a5a74da0c34cefa54ad781f0b50d3b7a70da8.png",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Behaviour change",
+        "body": "<p>Uspendisse faucibus, lorem nec egestas vestibulum, tellus leo fringilla leo.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/1a5a5a74da0c34cefa54ad781f0b50d3b7a70da8.png",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Green skills",
+        "body": "<p>Duis iaculis ultrices nisi ac posuere. Curabitur eu auctor ligula, a semper leo.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/7b612e1fa8e6f96784454620e832644a8f213b29.png",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Impact",
+        "body": "<p>Fusce quis nibh sit amet eros porttitor interdum.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/7b612e1fa8e6f96784454620e832644a8f213b29.png",
+          "alt": "",
+          "attribution": ""
+        }
+      }
+    ],
+    "bodyAfter": ""
+  },
+  {
+    "_component": "graphic",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68b73eee4001500ca03c791b",
+    "_parentId": "68b73eee4001500ca03c78f2",
+    "_type": "component",
+    "_layout": "left",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_graphic": {
+      "alt": "",
+      "longdescription": "",
+      "large": "course/en/assets/afad523023e37db665b387fde1c6abb4ba008da2.png",
+      "small": "course/en/assets/afad523023e37db665b387fde1c6abb4ba008da2.png",
+      "attribution": "",
+      "_url": "",
+      "_target": null
+    },
+    "_isScrollable": false,
+    "_defaultScrollPercent": 0
+  },
+  {
+    "_component": "text",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "A recreation of The Responsible Business Map",
+    "displayTitle": "A recreation of The Responsible Business Map",
+    "body": "<p>Originally created by Business In The Community. src: <a href=\"https://www.bitc.org.uk/the-responsible-business-map/\" target=\"_blank\">The Responsible Business Map</a></p><p>Intro text about why the company has broken down the map into three categories. The text under each title tells the learner more about what the company is doing in that specific area.</p>",
+    "_id": "68b73eee4001500ca03c791c",
+    "_parentId": "68b73eee4001500ca03c7904",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": ""
+  },
+  {
+    "_component": "mcq",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Question two",
+    "displayTitle": "Question two",
+    "body": "<p>A scenario about another employee planning a proposition to test the learners ability to choose a design choice that will reduce the Net Zero Impact.</p>",
+    "_id": "68b7476c4001500ca03c7940",
+    "_parentId": "68b7476c4001500ca03c793f",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Option one (correct)",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option two (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option three (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option four (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 1,
+    "_feedback": {
+      "title": "",
+      "correct": "<p>Correct!<br><br>Confirm why the learner is correct, with facts and further information about why the answer is correct.&nbsp;</p>",
+      "_incorrect": {
+        "final": "<p>Not quite.<br><br>Confirm why the learner is incorrect, with facts and further information about why the correct answer is correct.&nbsp;</p>",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_component": "mcq",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Question three",
+    "displayTitle": "Question three",
+    "body": "<p>A scenario about another employee joining a project with a small amount of people making decisions to test the learners ability notice when there isn't a diverse decision panel.</p>",
+    "_id": "68b7484c4001500ca03c7943",
+    "_parentId": "68b7484c4001500ca03c7942",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Option one (correct)",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option two (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option three (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Option four (incorrect)",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 1,
+    "_feedback": {
+      "title": "",
+      "correct": "<p>Correct!<br><br>Confirm why the learner is correct, with facts and further information about why the answer is correct.&nbsp;</p>",
+      "_incorrect": {
+        "final": "<p>Not quite.<br><br>Confirm why the learner is incorrect, with facts and further information about why the correct answer is correct.&nbsp;</p>",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  }
+]

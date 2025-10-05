@@ -1,0 +1,112 @@
+{
+  "692a754dd9ed87e60c185b38a1145820adbc6858.jpg": {
+    "title": "woman_smiling_page_header_desktop.jpg",
+    "description": "page header ",
+    "tags": [
+      {
+        "title": "induction",
+        "_id": "6374bf1e205b003366c59f98"
+      }
+    ]
+  },
+  "89f5e28643a71ee1306e3290f5f4ce60ff86b937.jpg": {
+    "title": "woman_smiling_page_header_mobile.jpg",
+    "description": "page header",
+    "tags": [
+      {
+        "title": "induction",
+        "_id": "6374bf1e205b003366c59f98"
+      }
+    ]
+  },
+  "5655d25aa798a7a8e98b6003896378711422f773.jpg": {
+    "title": "woman-laughing-2.jpg",
+    "description": "menu item",
+    "tags": [
+      {
+        "title": "induction",
+        "_id": "6374bf1e205b003366c59f98"
+      }
+    ]
+  },
+  "bd942d0dcd1dfc481eb69a96681cd023b53c5ad8.png": {
+    "title": "Collab C&G Kineo.png",
+    "description": "logo",
+    "tags": [
+      {
+        "title": "Global",
+        "_id": "641b1497351e4425ca21f195"
+      }
+    ]
+  },
+  "37a122036aa51694591dfe9afa0a1192aa7cd8a8.svg": {
+    "title": "White Collab C&G Kineo.svg",
+    "description": "logo",
+    "tags": [
+      {
+        "title": "Global",
+        "_id": "641b1497351e4425ca21f195"
+      }
+    ]
+  },
+  "5933b74d1272882db83fcb1696dd962ed3a626c7.svg": {
+    "title": "C&G_Logo_Landscape_RGB_White.svg",
+    "description": "C&G_Logo_Landscape_RGB_White.svg",
+    "tags": [
+      {
+        "title": "Global",
+        "_id": "641b1497351e4425ca21f195"
+      }
+    ]
+  },
+  "b53c48db1669cb0285286aeb61de7b29e46d5b3c.png": {
+    "title": "report icon.png",
+    "description": "4 col single width graphic",
+    "tags": [
+      {
+        "title": "Responsible Business",
+        "_id": "653a37d84e1e796d89d45164"
+      }
+    ]
+  },
+  "1a5a5a74da0c34cefa54ad781f0b50d3b7a70da8.png": {
+    "title": "green-list-icon.png",
+    "description": "List",
+    "tags": [
+      {
+        "title": "Responsible Business",
+        "_id": "653a37d84e1e796d89d45164"
+      }
+    ]
+  },
+  "7b612e1fa8e6f96784454620e832644a8f213b29.png": {
+    "title": "yellow-list-icon.png",
+    "description": "list",
+    "tags": [
+      {
+        "title": "Responsible Business",
+        "_id": "653a37d84e1e796d89d45164"
+      }
+    ]
+  },
+  "a632ccb52f688e1d3959e99b1bc73f7de47d37e1.png": {
+    "title": "pink-list-icon.png",
+    "description": "list",
+    "tags": [
+      {
+        "title": "Responsible Business",
+        "_id": "653a37d84e1e796d89d45164"
+      }
+    ]
+  },
+  "afad523023e37db665b387fde1c6abb4ba008da2.png": {
+    "title": "responsible-buisness-diagram.png",
+    "description": "graphic",
+    "tags": [
+      {
+        "title": "Responsible Business",
+        "_id": "653a37d84e1e796d89d45164"
+      }
+    ]
+  }
+}
